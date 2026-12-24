@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#071223" />
+  <title>MERIDIAN · 多维研判台</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/static/css/app.css" />
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="主导航"></aside>
+    <div class="workspace">
+      <header class="topbar" id="topbar"></header>
+      <main class="view" id="view" tabindex="-1">
+        <div class="boot-screen">
+          <div class="boot-mark"><span></span><span></span><span></span><span></span></div>
+          <p>正在连接多维研判引擎…</p>
+        </div>
+      </main>
+    </div>
+  </div>
+  <div id="drawer-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+  <script src="/static/vendor/echarts.min.js"></script>
+  <script type="module" src="/static/js/app.js"></script>
+  <noscript><div class="noscript">请启用 JavaScript 以使用多维研判台。</div></noscript>
+</body>
+</html>

@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------------------
+# 只在本地保留、不要上传 GitHub 的内容
+# 文档、源码、规则卡和压缩后的 docs 截图都不在此排除
+# ---------------------------------------------------------------------------
+
+# Python 虚拟环境和依赖（约 190MB，本机重新安装即可）
+.venv/
+.venv-*/
+venv/
+env/
+
+# Python 与测试缓存（常含本机绝对路径，也会自动重建）
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.eggs/
+*.egg-info/
+build/
+dist/
+
+# 本机编辑器 / 系统文件
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 本机凭据（目前项目中没有；以后不要提交）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.netrc
+
+# 运行数据与日志：随每次刷新变化，属于本机状态，不是源码
+data/equity.db
+data/equity.db-*
+data/*.sqlite
+data/*.sqlite3
+data/*.sqlite-*
+data/*.db-wal
+data/*.db-shm
+data/*.db-journal
+data/*.log
+logs/
+*.log
+*.tmp
+*.bak
+
+# 浏览器测试运行时产物（Playwright 浏览器本体在用户缓存目录，不在项目内）
+.playwright/
+.pw-browsers/
+test-results/
+playwright-report/
+blob-report/
+node_modules/
